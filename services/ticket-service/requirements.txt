@@ -1,5 +1,5 @@
-fastapi==0.143.0
-uvicorn[standard]==0.54.0
-sqlalchemy==2.1.4
-psycopg[binary]==3.3.6
-prometheus-fastapi-instrumentator==8.1.0
+fastapi==0.168.0
+uvicorn[standard]==0.56.0
+sqlalchemy==2.1.10
+psycopg[binary]==3.3.10
+prometheus-fastapi-instrumentator==8.1.1
